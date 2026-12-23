@@ -1,6 +1,4 @@
-# Replikasi CNN-LSTM dan Optimasi Hyperparameter dengan Algoritma Genetika untuk Prediksi Konsumsi Daya Listrik Rumah Tangga pada Empat Resolusi Waktu
-
-*(English: CNN-LSTM Replication and Hyperparameter Optimization with a Genetic Algorithm for Household Electric Power Consumption Prediction at Four Time Resolutions)*
+# CNN-LSTM Replication and Hyperparameter Optimization with a Genetic Algorithm for Household Electric Power Consumption Prediction at Four Time Resolutions
 
 **Group 5**, Final Project (Tugas Besar, Paper No. 4), *Pembelajaran Mendalam untuk Teknik Elektro* (Deep Learning for Electrical Engineering), Magister Teknik Elektro (Master of Electrical Engineering), Telkom University.
 
@@ -29,8 +27,10 @@ This repository replicates the CNN-LSTM model of Kim & Cho (2019) on the UCI Ind
 |---|---|
 | `replikasi-paper-power-comsumption.ipynb` | Replication of the paper: Figures 1–8 and Tables 2, 4, 5, 6, 7, 8 (14 cells). Same notebook as the Kaggle link above. |
 | `usulan-paper-power-comsumption.ipynb` | Proposed extension. Cells 1–13 are **identical** to the replication notebook; cell 14 adds the GA optimization and the comparison with the baseline (Figure 9, Table 9). |
-| `Laporan_Tugas_Besar_Paper4_CNN-LSTM_Kaggle_Final.pdf` / `.docx` | Project report (Indonesian, IEEE two-column format, 6 pages). |
-| `Tubes_Deep_Learning_CNN-LSTM_Canva_Style.pptx` | Presentation slides (Indonesian, 8 slides, with speaker notes). |
+| `Final_Project_Report_Paper4_CNN-LSTM_EN.pdf` / `.docx` | Project report (English, IEEE two-column format, 6 pages). |
+| `Laporan_Tugas_Besar_Paper4_CNN-LSTM_Kaggle_Final.pdf` / `.docx` | Project report (Indonesian version of the same report). |
+| `Final_Project_Slides_CNN-LSTM_EN.pptx` | Presentation slides (English, 8 slides, with speaker notes). |
+| `Tubes_Deep_Learning_CNN-LSTM_Canva_Style.pptx` | Presentation slides (Indonesian version). |
 | `README.md` | This file. |
 
 Files produced when a notebook runs (saved automatically):
